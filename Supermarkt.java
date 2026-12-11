@@ -12,6 +12,7 @@ public class Supermarkt
     setParkplatz(newparkplatz);
 
   }
+ 
   public void setname(String newName)
   {
       name=newName;
@@ -33,4 +34,7 @@ public class Supermarkt
   public boolean getparkplatz(){
       return parkplatz;
   }
+  public void printkassa(){
+    System.out.println( name+ " Supermarkt: "+ kassen+" Kassen" + " - " +parkplatz);
+  } 
 } 
