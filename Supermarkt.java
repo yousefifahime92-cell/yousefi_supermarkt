@@ -41,6 +41,28 @@ public class Supermarkt
   {
       return parkplatz;
   }
+  
+  //Ort
+  public String getStadt()
+  {
+      String stadt;
+      int pos1;
+      pos1=name.indexOf(" ");
+      stadt=name.substring(0, pos1);
+      return stadt;  
+  }
+  
+  //Name
+  public String getsupermarktname()
+  {
+      String supermarktname;
+      int pos1;
+      pos1=name.indexOf(" ");
+      supermarktname=name.substring(pos1);
+      return supermarktname;
+      
+  }
+  
   public void printkassa()
   
   {
