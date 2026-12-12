@@ -23,7 +23,15 @@ public class Supermarkt
   }
   public void setkassen(int kassen)
   {
+      if((kassen>=1)&& (kassen<=100))
+      {
       this.kassen=kassen;
+      }
+      else
+      {
+          System.out.println("Fehler: ungultige kassennummer.Der Kassen nummer muss zwischen 1 und 100 sein!");
+          this.kassen=1;
+      }
   }
   public void setParkplatz(boolean Parkplatz)
   {
@@ -47,9 +55,16 @@ public class Supermarkt
   {
       String stadt;
       int pos1;
+      
+      if (name== null || !name.contains(" "))
+      {
+      System.out.println("Fehler:"+name +"enthält kein Stadt und Supermarktname");
+      return "Fehler: enthält kein Stadt";
+      }
+      
       pos1=name.indexOf(" ");
       stadt=name.substring(0, pos1);
-      return stadt;  
+      return stadt;
   }
   
   //Name
@@ -57,8 +72,14 @@ public class Supermarkt
   {
       String supermarktname;
       int pos1;
+       if (name== null || !name.contains(" "))
+      {
+      System.out.println("Fehler:" + name + "enthält kein Stadt und Supermarktname");
+      return "Fehler: enthält kein Supermarktname";
+      }
+      
       pos1=name.indexOf(" ");
-      supermarktname=name.substring(pos1);
+      supermarktname=name.substring(pos1+1);
       return supermarktname;
       
   }
