@@ -25,22 +25,37 @@ public class Supermarkt
   {
       this.kassen=kassen;
   }
-  public void setParkplatz(boolean Parkplatz) {
+  public void setParkplatz(boolean Parkplatz)
+  {
       this.parkplatz =Parkplatz;
-    }
+  }
   public String getname()
   {
       return name;
   }
-  public int getkassen(){
+  public int getkassen()
+  {
       return kassen;
   }
-  public boolean getparkplatz(){
+  public boolean getparkplatz()
+  {
       return parkplatz;
   }
-  public void printkassa(){
-      System.out.println( name+ " Supermarkt: "+ kassen+" Kassen" + " - " +parkplatz);
+  public void printkassa()
+  
+  {
+    if (parkplatz == true)
+    {
+         
+          System.out.println( name+ " Supermarkt: "+ kassen+" Kassen" + " - " +" mit parkplatz");
+    }
+    else
+    { 
+          System.out.println( name+ " Supermarkt: "+ kassen+" Kassen" + " - " +" ohne parkplatz");
+    }
   } 
+    
+      
   //Constructor 1
   public Supermarkt(String Name ,boolean Parkplatz,boolean Selbstbedienung,int Kassen,int Mitarbeiter)
   {
@@ -72,7 +87,7 @@ public class Supermarkt
   }
   public void printsupermarkt()
   {
-      System.out.println( name+ " Supermarkt: "+ "selbstbedienung:  "+selbstbedienung + " - " + kassen+" Kassen" + " - " + "parkplatz:"+parkplatz+ " - " +mitarbeiter+ " mitarbeiter");
+      System.out.println( name+ " Supermarkt: "+ "selbstbedienung:"+selbstbedienung + " - " + kassen+" Kassen" + " - " + "parkplatz:"+parkplatz+ " - " +mitarbeiter+ " mitarbeiter");
   
   }
   //Constructor3
