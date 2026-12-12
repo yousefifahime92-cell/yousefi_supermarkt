@@ -8,25 +8,25 @@ public class Supermarkt
   private int         mitarbeiter;
   private boolean selbstbedienung;  
   //Constructor*
-  public Supermarkt(String newname, int newkassen, boolean newparkplatz)
+  public Supermarkt(String name, int kassen, boolean parkplatz)
   {
-    setname(newname);
-    setkassen(newkassen);
-    setParkplatz(newparkplatz);
+    setname(name);
+    setkassen(kassen);
+    setParkplatz(parkplatz);
     
 
   }
  
-  public void setname(String newName)
+  public void setname(String Name)
   {
-      name=newName;
+      this.name=Name;
   }
-  public void setkassen(int newkassen)
+  public void setkassen(int kassen)
   {
-      kassen=newkassen;
+      this.kassen=kassen;
   }
-  public void setParkplatz(boolean newParkplatz) {
-        parkplatz = newParkplatz;
+  public void setParkplatz(boolean Parkplatz) {
+      this.parkplatz =Parkplatz;
     }
   public String getname()
   {
@@ -39,51 +39,47 @@ public class Supermarkt
       return parkplatz;
   }
   public void printkassa(){
-    System.out.println( name+ " Supermarkt: "+ kassen+" Kassen" + " - " +parkplatz);
+      System.out.println( name+ " Supermarkt: "+ kassen+" Kassen" + " - " +parkplatz);
   } 
   //Constructor 1
-  public Supermarkt(String neuName ,boolean neuParkplatz,boolean neuSelbstbedienung,int neuKassen,int neuMitarbeiter)
+  public Supermarkt(String Name ,boolean Parkplatz,boolean Selbstbedienung,int Kassen,int Mitarbeiter)
   {
-     setName(neuName);
-     setParkplatz(neuParkplatz);
-     setSelbstbedienung(neuSelbstbedienung);
-     setKassen(neuKassen);
-     setMitarbeiter(neuMitarbeiter);
+     setName(Name);
+     setParkplatz(Parkplatz);
+     setSelbstbedienung(Selbstbedienung);
+     setKassen(Kassen);
+     setMitarbeiter(Mitarbeiter);
   }
-  public void setName(String neuName)
+  public void setName(String Name)
   {
-      name=neuName;
+      this.name=Name;
   } 
-  public void setParkplat(boolean neuParkplatz)
+  public void setParkplat(boolean Parkplatz)
   {
-      parkplatz=neuParkplatz;
+      this.parkplatz=Parkplatz;
   }
-  public void setSelbstbedienung(boolean neuSelbstbedienung)
+  public void setSelbstbedienung(boolean Selbstbedienung)
   {
-      selbstbedienung=neuSelbstbedienung;
+      this.selbstbedienung=Selbstbedienung;
   }
-  public void setKassen(int neuKassen)
+  public void setKassen(int Kassen)
   {
-      kassen=neuKassen;
+      this.kassen=Kassen;
   }
-  public void setMitarbeiter(int neuMitarbeiter)
+  public void setMitarbeiter(int Mitarbeiter)
   {
-      mitarbeiter=neuMitarbeiter;
+      this.mitarbeiter=Mitarbeiter;
   }
-  //Constructor2
-  public Supermarkt(String neuName, boolean neuParkplatz, int neuKassen)
+  public void printsupermarkt()
   {
-      setName(neuName);
-      setParkplatz(neuParkplatz);
-      setSelbstbedienung(false);
-      setMitarbeiter(20);
-      setKassen(neuKassen);
+      System.out.println( name+ " Supermarkt: "+ "selbstbedienung:  "+selbstbedienung + " - " + kassen+" Kassen" + " - " + "parkplatz:"+parkplatz+ " - " +mitarbeiter+ " mitarbeiter");
+  
   }
   //Constructor3
-  public Supermarkt(String neuName,boolean neuParkplatz)
+  public Supermarkt(String Name,boolean Parkplatz)
   {
-      setName(neuName);
-      setParkplatz(neuParkplatz);
+      setName(Name);
+      setParkplatz(Parkplatz);
       setSelbstbedienung(false);
       setKassen(1);
       setMitarbeiter(20);
@@ -94,9 +90,9 @@ public class Supermarkt
   //Constructor5 war gleich Constructor*
  
   //Constructor6
-  public Supermarkt(String neuName)
+  public Supermarkt(String Name)
   {
-      setName(neuName);
+      setName(Name);
       setParkplatz(false);
       setSelbstbedienung(false);
       setKassen(1);
