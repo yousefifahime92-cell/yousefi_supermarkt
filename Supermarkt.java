@@ -122,7 +122,16 @@ public class Supermarkt
   }
   public void setKassen(int Kassen)
   {
-      this.kassen=Kassen;
+      if((kassen>=1)&& (kassen<=100))
+      {
+      this.kassen=kassen;
+      }
+      else
+      {
+          System.out.println("Fehler: ungultige kassennummer.Der Kassen nummer muss zwischen 1 und 100 sein!");
+          this.kassen=1;
+      }
+      
   }
   public void setMitarbeiter(int Mitarbeiter)
   {
