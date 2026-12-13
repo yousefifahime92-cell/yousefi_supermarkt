@@ -97,6 +97,13 @@ public class Supermarkt
           System.out.println( name+ " Supermarkt: "+ kassen+" Kassen" + " - " +" ohne parkplatz");
     }
   } 
+    //Object Reference
+  public void printsupermarkt2()
+  {
+    String parkplatzText = parkplatz ? "mit Parkplatz" : "ohne Parkplatz";
+    System.out.println(name + " - Kassen: " + kassen + " - " + parkplatzText);
+  }
+  
     
       
   //Constructor 1
@@ -174,6 +181,7 @@ public class Supermarkt
       setKassen(1);
       setMitarbeiter(20);
   }
+  
   
 } 
 
