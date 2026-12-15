@@ -11,8 +11,9 @@ public class Supermarkt
   public Supermarkt(String name, int kassen, boolean parkplatz)
   {
     setname(name);
-    setkassen(kassen);
     setParkplatz(parkplatz);
+    setKassen(kassen);
+    
     
 
   }
@@ -21,22 +22,57 @@ public class Supermarkt
   {
       this.name=Name;
   }
-  public void setkassen(int kassen)
-  {
-      if((kassen>=1)&& (kassen<=100))
-      {
-      this.kassen=kassen;
-      }
-      else
-      {
-          System.out.println("Fehler: ungultige kassennummer.Der Kassen nummer muss zwischen 1 und 100 sein!");
-          this.kassen=1;
-      }
-  }
   public void setParkplatz(boolean Parkplatz)
   {
       this.parkplatz =Parkplatz;
   }
+  //mit parkplatz: kassen (1,20)
+  //ohne parkplatz kassen(2,100)
+  public void setKassen(int kassen)
+  {
+      if(parkplatz==true)
+      {
+       if ((kassen>=1) && (kassen<=20))
+       {
+           this.kassen=kassen;
+       }
+       else
+       {if (kassen<1)
+        
+        {
+         System.out.println("Fehler:Kassen min=1");
+         this.kassen=1;
+        }
+        if(kassen>20)
+        {
+            System.out.println("Fehler:Kassen max=20");
+            this.kassen=20;
+            
+        }
+       }
+      } 
+      else
+      {
+        if((kassen>=2)&& (kassen<=100))
+        {
+          this.kassen=kassen;  
+        }
+        else
+        {if (kassen<2)
+         {
+            System.out.println("Fehler: min kassen=2");
+            this.kassen=2;
+         }
+        if(kassen>100)
+        {
+            System.out.println("Fehler: max kassen=100");
+            this.kassen=100;
+        }
+      
+        }
+      }
+  }
+  
   public String getname()
   {
       return name;
@@ -127,19 +163,7 @@ public class Supermarkt
   {
       this.selbstbedienung=Selbstbedienung;
   }
-  public void setKassen(int Kassen)
-  {
-      if((kassen>=1)&& (kassen<=100))
-      {
-      this.kassen=kassen;
-      }
-      else
-      {
-          System.out.println("Fehler: ungultige kassennummer.Der Kassen nummer muss zwischen 1 und 100 sein!");
-          this.kassen=1;
-      }
-      
-  }
+  
   public void setMitarbeiter(int Mitarbeiter)
   {
       this.mitarbeiter=Mitarbeiter;
